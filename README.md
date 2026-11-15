@@ -1,3 +1,11 @@
+> **Dit project wordt niet verder ontwikkeld.** v3 krijgt alleen nog noodzakelijke fixes
+> zolang bestaande installaties erop draaien. De opvolger (v4) staat op
+> https://github.com/zabuto/buurtpreventie en valt onder de PolyForm Noncommercial License 1.0.0.
+> Deze repository (v1 tot en met v3) blijft onder de MIT-licentie.
+>
+> *No longer developed. Successor: https://github.com/zabuto/buurtpreventie
+> (PolyForm Noncommercial 1.0.0). This repository (v1–v3) remains MIT-licensed.*
+
 # Actieve buurtpreventie
 
 Met deze applicatie kunnen geregistreerde leden van de actieve buurtpreventie het lopen door de buurt inroosteren.
